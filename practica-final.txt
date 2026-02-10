@@ -1,0 +1,39 @@
+-----------------------------
+Algoritmo:
+1. Definir el valor actual del Euro y Dolar con respecto al Peso Mexicano
+2. Solicitar al usuario el tipo de conversion (euro a MXN o dolar a MXN) 
+3. Solicitar al usuario el monto a convertir
+4. Relizar la conversion utilizando el tipo de cambio correspondiente
+5. Mostrar el resultado de la conversion al usuario
+
+-----------------------------
+
+-----------------------------
+Pseudocodigo:
+
+Inicio
+
+    #Paso 1 :Definir el valor actual del Euro y Dolar con respecto al Peso Mexicano
+    Definir tipo_cambio_eur_a_mxn = 23.70
+    Definir tipo_cambio_usd_a_mxn = 20.70
+
+    #Paso 2: Solicitar al usuario el tipo de conversion (Euro a MXN o Dolar a MXN)
+    Mostrar mensaje: "Ingrese la moneda de origen para la conversion (EUR/USD): "
+
+    #Paso 3: Solicitar al usuario el monto a convertir.
+    Mostrar mensaje : "Ingrese el monto a convertir: "
+
+    #Paso 4: Relizar la conversion utilizando el tipo de cambio correspondiente
+    #Paso 5: Mostrar el resultado de la conversion al usuario
+
+    Si tipo_conversion == "EUR"
+        Calcular resultado = Monto_a_convertir * tipo_cambio_eur_a_mxn
+        Mostrar "El resultado de la conversion de EUR a MXN es:", resultado
+    Sino si tipo_conversion == "USD"
+        calcular resultado = Monto_a_convertir * tipo_cambio_usd_a_mxn
+        Mostrar "El resultado de la conversion de USD a MXN es:", resultado
+    Sino
+    Mostrar: "No esta disponible este tipo de conversion actualmente"
+Fin
+
+
